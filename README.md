@@ -33,6 +33,21 @@ A compilation of Indonesian authors who have published paper(s) in the selected 
  
 
 =======
+### Neurips 2026
+* **Naufal Suryanto**, Muzammal Naseer, Pengfei Li, Syed Talal Wasim, Jinhui Yi, Juergen Gall, Paolo Ceravolo, Ernesto Damiani, *RedSage: A Cybersecurity Generalist LLM [[Paper](https://arxiv.org/abs/2508.00289)]
+* Wei-Yao Wang, Kazuya Tateishi, Shuyang Cui, **Christian Simon**, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, *Omni-Interactive Universal Embedder* [[Paper](https://arxiv.org/pdf/2608.27044)]
+
+### ECCV 2026
+* Sicheng Zhang, Muzammal Naseer, Binzhu Xie, **Naufal Suryanto**, Shi Qiu, Jamal Bentahar, Naveed Akhtar, Mubarak Shah, *ReasonCLIP-58M: Visually Grounded Commonsense Reasoning Supervision for CLIP* [[Paper](https://arxiv.org/pdf/2606.26794)]
+* Dongseok Shim, Julian Tanke, Kengo Uchida, **Christian Simon**, Koichi Saito, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, *Odoriko: A Shape-Aware Multimodal Diffusion Framework for Human Motion* [[Paper](https://arxiv.org/pdf/2606.21135)]
+
+### ICLR 2026
+* **Naufal Suryanto**, Muzammal Naseer, Pengfei Li, Syed Talal Wasim, Jinhui Yi, Juergen Gall, Paolo Ceravolo, Ernesto Damiani, *RedSage: A Cybersecurity Generalist LLM [[Paper](https://arxiv.org/abs/2508.00289)] 
+
+### CVPR 2026
+* **Christian Simon**, Masato Ishii, Akio Hayakawa, Zhi Zhong, Shusuke Takahashi, Takashi Shibuya, and Yuki Mitsufuji , *Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models* [[Paper](https://arxiv.org/abs/2602.20981)] [[Project page](https://echoesovertime.github.io/)]
+* Mohamad Alansari, **Naufal Suryanto**, Divya Velayudhan, Sajid Javed, Naoufel Werghi, Muzammal Naseer, *SPARROW: Learning Spatial Precision and Temporal Referential Consistency in Pixel-Grounded Video MLLMs* [[Paper](https://arxiv.org/pdf/2603.12382)] 
+
 ### ICCV 2025
 * **Christian Simon**, Masato Ishii, Akio Hayakawa, Zhi Zhong, Shusuke Takahashi, Takashi Shibuya, and Yuki Mitsufuji , *TITAN-Guide: Taming Inference-Time AligNment for Guided Text-to-Video Diffusion Models* [[Paper](https://arxiv.org/abs/2508.00289)] [[Project page](https://titanguide.github.io/)]
 * Dat Nguyen, **Marcella Astrid**, Anis Kacem, Enjie Ghorbel, and Djamila Aouada, *Vulnerability-Aware Spatio-Temporal Learning for Generalizable Deepfake Video Detection* [[Paper](https://arxiv.org/abs/2501.01184)]
